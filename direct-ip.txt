@@ -1,0 +1,34 @@
+IP-CIDR,
+IP-CIDR,<?xml version="1.0" encoding="utf-8"?>
+IP-CIDR,<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+IP-CIDR, "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+IP-CIDR,<html>
+IP-CIDR,  <head>
+IP-CIDR,    <title>503 Backend.max_conn reached</title>
+IP-CIDR,  </head>
+IP-CIDR,  <body>
+IP-CIDR,    <h1>Error 503 Backend.max_conn reached</h1>
+IP-CIDR,    <p>Backend.max_conn reached</p>
+IP-CIDR,    <h3>Error 54113</h3>
+IP-CIDR,    <p>Details: cache-bur-kbur8200123-BUR 1798295348 3703656480</p>
+IP-CIDR,    <hr>
+IP-CIDR,    <p>Varnish cache server</p>
+IP-CIDR,  </body>
+IP-CIDR,</html>
+IP-CIDR,
+IP-CIDR,<?xml version="1.0" encoding="utf-8"?>
+IP-CIDR,<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+IP-CIDR, "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+IP-CIDR,<html>
+IP-CIDR,  <head>
+IP-CIDR,    <title>503 Backend.max_conn reached</title>
+IP-CIDR,  </head>
+IP-CIDR,  <body>
+IP-CIDR,    <h1>Error 503 Backend.max_conn reached</h1>
+IP-CIDR,    <p>Backend.max_conn reached</p>
+IP-CIDR,    <h3>Error 54113</h3>
+IP-CIDR,    <p>Details: cache-bur-kbur8200148-BUR 1798295348 4149871174</p>
+IP-CIDR,    <hr>
+IP-CIDR,    <p>Varnish cache server</p>
+IP-CIDR,  </body>
+IP-CIDR,</html>
